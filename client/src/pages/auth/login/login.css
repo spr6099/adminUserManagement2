@@ -1,0 +1,71 @@
+.login {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #f4f6f8;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+  display: grid;
+  gap: 1.5rem;
+}
+
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.login-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.login .form-group {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.login .form-group label {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.login .form-group input {
+  padding: 0.6rem 0.7rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.login .form-group input:focus {
+  border-color: #2563eb;
+}
+
+.login .log-button {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 4px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.login .reg-button{
+  padding: 2px;
+  border: none;
+  border-radius: 4px;
+  color: #220aaa;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.login .log-button:hover {
+  background: #1e4ed8;
+}
